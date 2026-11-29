@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "claude": {
-    "checkedAt": "2026-11-28T13:00:17.652Z",
-    "lastAttemptAt": "2026-11-28T13:00:17.652Z",
+    "checkedAt": "2026-11-29T03:00:15.012Z",
+    "lastAttemptAt": "2026-11-29T03:00:15.012Z",
     "error": null,
     "announcements": [
       {
@@ -354,8 +354,8 @@
   },
   "grok": {
     "checkedAt": "2026-11-28T13:00:25.553Z",
-    "lastAttemptAt": "2026-11-28T13:00:25.553Z",
-    "error": null,
+    "lastAttemptAt": "2026-11-29T03:00:17.885Z",
+    "error": "本次公开数据采集失败，保留上次核验记录",
     "announcements": [
       {
         "id": "2106083136002310193",
